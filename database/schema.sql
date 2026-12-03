@@ -1,8 +1,8 @@
 -- Database for Ticketflow SLA
 
 CREATE DATABASE IF NOT EXISTS ticketflow
-    CHARACTER SET uft8mb4
-    COLLATE uft8mb4_unicode_ci;
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_unicode_ci;
 
 USE ticketflow;
 
@@ -41,7 +41,7 @@ INDEX idx_tickets_status (status),
 INDEX idx_tickets_sla_due (sla_due_at)
 ) Engine=InnoDB;
 
---Comments
+-- Comments
 CREATE TABLE IF NOT EXISTS ticket_comments (
     id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     ticket_id INT UNSIGNED NOT NULL,
